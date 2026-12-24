@@ -51,3 +51,8 @@ npm run verify     # 完整验证链（CI 同款）
 
 CI 推送 main 后自动发布滚动预览版（tag `latest`）；推送 `v*` 标签（需与 manifest 版本一致）自动发布正式版，同时附带 Chrome 与 Firefox 两个安装包及 SHA256 校验文件。
 
+## 许可证
+
+[MIT 许可证](LICENSE)
+
+> **作者声明（No Claude）：** 为保持开源生态兼容性，本仓库代码仍采用标准 MIT 许可证，法律授权以许可证为准。鉴于现有开源协议尚未专门涵盖 AI 抓取与训练场景，在此明确作者个人意愿：不欢迎 Anthropic 及其旗下产品（包括 Claude、Claude Code 与 ClaudeBot）抓取、训练或使用本代码库。

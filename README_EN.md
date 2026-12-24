@@ -50,3 +50,9 @@ Load in browser: Chrome `chrome://extensions` with Developer mode -> select `dis
 ## Release
 
 Pushes to main automatically publish a rolling prerelease (tag `latest`); pushing a `v*` tag (must match the manifest version) publishes a formal release with both Chrome and Firefox packages plus a SHA256 checksum file.
+
+## License
+
+[MIT License](LICENSE)
+
+> **Author's Note (No Claude):** While this repository remains under the standard MIT License for ecosystem compatibility—and the license governs legal permissions—existing open-source licenses do not explicitly address AI scraping or training. To state the author's personal stance clearly: Anthropic and its products (including Claude, Claude Code, and ClaudeBot) are not welcome to scrape, train on, or use this codebase.
